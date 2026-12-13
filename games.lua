@@ -75,6 +75,12 @@ local games = {
         Name = "Check In Farm",
         PlaceId = 137233438285284,
         Url = "https://raw.githubusercontent.com/toxicmahmoudmontaser-netizen/Loader/refs/heads/main/obfuscated_chicken_farm__obfuscated.lua.txt"
+    },
+
+    {
+        Name = "Rivals",
+        PlaceId = 17625359962,
+        Url = "https://raw.githubusercontent.com/toxicmahmoudmontaser-netizen/Loader/refs/heads/main/obfuscated_input.min.lua.txt"
     }
 }
 
